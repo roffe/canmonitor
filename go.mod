@@ -54,4 +54,4 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 )
 
-replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20261126185115-8006a7a6f08a
+replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20261212174045-97e61d70352c
