@@ -63,3 +63,11 @@ jobs:
         files: |
           canmonitor_win64.zip
           canmonitor_win32.zip
+
+  announce:
+    needs: build
+    uses: roffe/discord-announce/.github/workflows/announce.yml@master
+    with:
+      name: canmonitor
+    secrets:
+      webhook: ${{ secrets.DISCORD_WEBHOOK }}
